@@ -1,0 +1,110 @@
+:root {
+  color-scheme: light;
+  --background:#101010;
+  --road-dark:#2c2c2c;
+  --road-light:#3b3b3b;
+  --lane:#5c5858;
+  --accent:#f7c947;
+  --text:#f9f9f9;
+  font-family:'Space Grotesk', 'Manrope', system-ui, sans-serif;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(circle at top, rgba(247,201,71,0.25), transparent 55%), #0f0f0f;
+  color:var(--text);
+}
+
+.stage {
+  width:min(420px,90vw);
+  text-align:center;
+  padding:1.5rem;
+  background:linear-gradient(180deg, rgba(255,255,255,0.05), rgba(15,15,15,0.95));
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:1rem;
+  box-shadow:0 20px 60px rgba(0,0,0,0.6);
+}
+
+header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:0.75rem;
+}
+
+.scoreboard {
+  display:flex;
+  flex-direction:column;
+  gap:0.125rem;
+  font-variation-settings:'wght' 600;
+}
+
+.instructions {
+  font-size:0.75rem;
+  margin:0;
+  color:rgba(255,255,255,0.7);
+}
+
+.canvas-wrapper {
+  background:var(--road-dark);
+  border-radius:1rem;
+  padding:1rem 0;
+  box-shadow:inset 0 0 30px rgba(0,0,0,0.6);
+}
+
+canvas {
+  width:100%;
+  height:auto;
+  background:linear-gradient(180deg, var(--road-light), var(--road-dark));
+  border-radius:0.5rem;
+  display:block;
+  margin:0 auto;
+}
+
+.controls {
+  margin-top:1rem;
+  display:flex;
+  flex-direction:column;
+  gap:0.5rem;
+  width:100%;
+}
+
+.controls button {
+  width:72px;
+  height:48px;
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.2);
+  color:var(--text);
+  border-radius:999px;
+  font-size:1.25rem;
+  font-weight:600;
+  letter-spacing:0.08em;
+  transition:transform 130ms ease, border-color 130ms ease;
+  cursor:pointer;
+  user-select:none;
+}
+
+.controls button:active {
+  transform:scale(0.95);
+  border-color:var(--accent);
+}
+
+.controls > div {
+  display:flex;
+  justify-content:center;
+  gap:0.4rem;
+}
+
+footer {
+  margin-top:1rem;
+  font-size:0.8rem;
+  color:rgba(255,255,255,0.6);
+}

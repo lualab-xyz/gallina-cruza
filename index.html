@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallina Cruzando</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <header>
+        <div class="scoreboard">
+          <strong>Nivel</strong>
+          <span id="level">1</span>
+        </div>
+        <p class="instructions">
+          Usa las flechas del teclado o los botones abajo para guiar a la gallina.
+        </p>
+      </header>
+      <section class="canvas-wrapper">
+        <canvas id="game" width="360" height="550"></canvas>
+      </section>
+      <section class="controls" aria-label="Controles en pantalla">
+        <button data-direction="up" aria-label="Arriba">↑</button>
+        <div>
+          <button data-direction="left" aria-label="Izquierda">←</button>
+          <button data-direction="down" aria-label="Abajo">↓</button>
+          <button data-direction="right" aria-label="Derecha">→</button>
+        </div>
+      </section>
+      <footer>
+        <p>Evita todos los vehículos. Cada nivel suma carriles.</p>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
